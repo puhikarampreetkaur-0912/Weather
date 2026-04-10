@@ -1,0 +1,57 @@
+/* Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Body */
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(to right, #e10c90, #ecefef);
+}
+
+
+/* Container */
+
+.weather-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+/* Card */
+
+.card {
+    width: 350px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    border-radius: 15px;
+    color: white;
+    margin: 50px 500px 50px 500px;
+    text-align: center;
+}
+
+.main {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    /* horizontal center */
+    align-items: center;
+    /* vertical center */
+    padding-top: 20px;
+    /* space for header */
+}
+
+html,
+body,
+#root {
+    width: 100%;
+    height: 100%;
+}
